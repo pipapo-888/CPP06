@@ -17,3 +17,4 @@ Data &Data::operator=(const Data &obj)
 }
 
 Data::~Data() {}
+
